@@ -1,8 +1,6 @@
 # rivt Tools
 
-A launcher for engineering tools that each live in their own folder (usually their
-own git repo). Double-click `tool-launcher-new.pyw` (or run `python tool_launcher.py`)
-to open it.
+rivt-Tools are a set of standalone calculation tools with a launcher that self organizes using file names. Each tool lives in its own folder local folder and git repo). Double-click `tool-launcher-new.pyw` on windows or run `python tool_launcher.py` on any platform to open the tool browser.
 
 ## How tools are organized
 
