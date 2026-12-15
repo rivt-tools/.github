@@ -1,6 +1,6 @@
-# rivtTools
+# rivt-tools
 
-rivtTools are a set of standalone calculation tools with a launcher that self organizes using file names. Each tool lives in its own folder and git repo. Double-click `tool-launcher-new.pyw` on windows or run `python tool_launcher.py` on any platform to open the tool browser.
+rivt-tools are a set of standalone calculation tools with a launcher that self organize into categories using file names. Each tool is contained in its own folder and can be uploaded to a GitHub repo using the included bat file and the GitHub cli (for Windows). Double-click `tool-launcher-new.pyw` on windows or run `python tool_launcher.py` on any platform to open the tool browser.  Download the `rvtools-launch` repo and expand in a folder. In the same folder download the repo of a tool as a zip and expand.  The launcher will organize categories by the prefix of the tool before 
 
 ## How tools are organized
 
